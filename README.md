@@ -1,1 +1,1 @@
-My First Project on GitHub
+This is my Laundry Management System project.
